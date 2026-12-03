@@ -1,0 +1,6 @@
+{
+  "name": "Siam Feed & Food — Kai Num Chok Wholesale",
+  "description": "Wholesale chicken cuts catalog, volume discount calculator, 7-day ledger dashboard, and quotation builder for Siam Feed & Food Co., Ltd.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
